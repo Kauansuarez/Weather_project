@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link
+    href="https://fonts.googleapis.com/css2?family=Cascadia+Mono:ital,wght@0,200..700;1,200..700&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Zalando+Sans+Expanded:ital,wght@0,200..900;1,200..900&display=swap"
+    rel="stylesheet">
+    <title>Weather prevision</title>
+</head>
+<body>
+    <div class="titulos">
+        <h1>Weather prevision</h1>
+        <h3>Descubra o clima de sua cidade de forma rapida</h3>
+   </div>
+   <div class="container">
+      
+        <form method="post">
+            <label  class="texto" for="city" >Digite o nome da cidade</label>
+            <input type="text"  class="cidade" id="city-input" name="city" required placeholder="Ex: São Paulo">
+            <button id="search">Obter previsão</button>
+            <p id="error-mensagem"></p>
+        </form>
+    </div>
+
+    <div id="weatherData" class="hidden">
+      <h2>
+        <i class="fa-solid fa-location-dot"></i>
+        <span id="city">Diadema</span>
+        <img src="https://flagsapi.com/BR/flat/64.png" alt="Brazil flag" id="country"/>
+      </h2>
+      <p id="temperature"><span>38</span>&deg;C</p>
+      <div id="descripton-container">
+        <p id="description">Ensolarado</p>
+        <img src="https://openweathermap.org/payload/api/media/file/01d.png" id="weather-icon" alt="Icone do clima"  />
+      </div>
+      <div id="details-container">
+        <p id="humidity"> 
+            <i class="fa-solid fa-droplet"></i>
+            <span id="humidity-span">80%</span>
+        </p>
+        
+        <p id="wind">
+            <i class="fa-solid fa-wind"></i>
+            <span id="wind-span">50 km/h</span>
+
+        </p>
+      </div>
+
+    </div>
+<script src="script.js"></script>
+
+</body>
+</html>
